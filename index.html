@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groundwork</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+</head>
+<body>
+
+    <div class="app">
+        <header>
+            <h1>Groundwork</h1>
+            <span id="status">قطع</span>
+        </header>
+
+        <section id="setup">
+            <h2>اتصال به دوستت</h2>
+
+            <input id="nickname" placeholder="نام شما">
+
+            <button id="create">ساخت اتاق</button>
+
+            <div id="hostArea" hidden>
+                <p>کد اتاق:</p>
+                <strong id="roomCode"></strong>
+                <button id="copy">کپی کد</button>
+            </div>
+
+            <hr>
+
+            <input id="joinCode" placeholder="کد دوستت">
+            <button id="join">پیوستن به اتاق</button>
+
+            <p id="error"></p>
+        </section>
+
+        <section id="chat" hidden>
+            <h2>گفت‌وگوی دونفره</h2>
+            <p id="partner"></p>
+
+            <div id="messages"></div>
+
+            <form id="sendForm">
+                <input id="message" placeholder="پیامت را بنویس...">
+                <button>ارسال</button>
+            </form>
+
+            <button id="close">قطع اتصال</button>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

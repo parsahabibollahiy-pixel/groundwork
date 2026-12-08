@@ -1,0 +1,203 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #101820;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app {
+    width: 100%;
+    max-width: 650px;
+    background: #17212b;
+    border: 1px solid #263746;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px #00000055;
+}
+
+header {
+    background: #202b36;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #30404e;
+}
+
+header h1 {
+    font-size: 23px;
+    color: #55b8e8;
+}
+
+#status {
+    color: #9eabb7;
+    font-size: 13px;
+}
+
+#setup,
+#chat {
+    padding: 24px;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    background: #253442;
+    border: 1px solid #3b5062;
+    border-radius: 9px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #55b8e8;
+}
+
+input::placeholder {
+    color: #9aa8b5;
+}
+
+button {
+    background: #248bc2;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 18px;
+    margin: 7px 0;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1676aa;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #354553;
+    margin: 22px 0;
+}
+
+#hostArea {
+    background: #223442;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+#roomCode {
+    color: #65c8ff;
+    font-size: 25px;
+    letter-spacing: 4px;
+    display: inline-block;
+    margin: 10px;
+}
+
+#error {
+    color: #ff7777;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+#partner {
+    color: #65c8ff;
+    margin-bottom: 12px;
+}
+
+#messages {
+    height: 350px;
+    overflow-y: auto;
+    background: #101a23;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.mine,
+.other {
+    max-width: 80%;
+    padding: 10px 13px;
+    margin: 9px 0;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+}
+
+.mine {
+    background: #176b91;
+    margin-right: auto;
+}
+
+.other {
+    background: #293b4a;
+    margin-left: auto;
+}
+
+.mine b,
+.other b {
+    color: #9bdcff;
+    font-size: 12px;
+}
+
+.mine p,
+.other p {
+    margin-top: 6px;
+    line-height: 1.7;
+}
+
+#sendForm {
+    display: flex;
+    gap: 8px;
+}
+
+#sendForm input {
+    flex: 1;
+}
+
+#sendForm button {
+    min-width: 75px;
+}
+
+#close {
+    background: #a83d48;
+}
+
+#close:hover {
+    background: #852d37;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 8px;
+    }
+
+    #setup,
+    #chat {
+        padding: 16px;
+    }
+
+    #messages {
+        height: 300px;
+    }
+}
