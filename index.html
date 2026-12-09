@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groundwork</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/appwrite@29.0.0"></script>
+</head>
+<body>
+
+  <main class="app">
+
+    <section id="authScreen" class="auth-screen">
+      <h1>Groundwork</h1>
+      <p>پیام‌رسان خصوصی دونفره</p>
+
+      <div id="authNameWrap">
+        <input id="displayName" type="text" placeholder="نام نمایشی">
+        <input id="username" type="text" placeholder="نام کاربری">
+      </div>
+
+      <input id="email" type="email" placeholder="ایمیل">
+      <input id="password" type="password" placeholder="رمز عبور">
+
+      <button id="authSubmit">ثبت‌نام</button>
+      <button id="authSwitch" class="secondary">حساب دارم؛ ورود</button>
+      <p id="authMessage"></p>
+    </section>
+
+    <section id="mainScreen" hidden>
+      <header>
+        <div>
+          <h1>Groundwork</h1>
+          <span id="currentUser"></span>
+        </div>
+        <button id="logoutBtn" class="secondary">خروج</button>
+      </header>
+
+      <div class="layout">
+        <aside>
+          <h2>مخاطبین</h2>
+
+          <form id="addContactForm">
+            <input id="newContactUsername" placeholder="نام کاربری دوستت">
+            <button type="submit">افزودن مخاطب</button>
+          </form>
+
+          <p id="addContactMessage"></p>
+          <div id="contactsList"></div>
+        </aside>
+
+        <section class="chat">
+          <div class="chat-header">
+            <h2 id="chatTitle">گفت‌وگو</h2>
+            <p id="chatSubtitle">یک مخاطب انتخاب کن</p>
+          </div>
+
+          <div id="messages"></div>
+
+          <form id="sendForm">
+            <input id="messageInput" placeholder="پیامت را بنویس..." disabled>
+            <button id="sendButton" type="submit" disabled>ارسال</button>
+          </form>
+        </section>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
